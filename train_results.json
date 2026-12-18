@@ -1,0 +1,154 @@
+{
+ "n_positions": 54263,
+ "n_train": 16283,
+ "n_test": 37980,
+ "n_larger": 20000,
+ "win_fraction": 0.9354440410592854,
+ "ablation": {
+  "full": {
+   "heldout": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "larger": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "endgame": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "n_features": 14
+  },
+  "no basic features": {
+   "heldout": {
+    "acc": 0.9998683517640864,
+    "win_recall": 0.9999436857665776,
+    "loss_recall": 0.9987829614604462,
+    "balanced": 0.9993633236135119
+   },
+   "larger": {
+    "acc": 0.98765,
+    "win_recall": 0.9868582069699389,
+    "loss_recall": 1.0,
+    "balanced": 0.9934291034849694
+   },
+   "endgame": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "n_features": 10
+  },
+  "no bit features": {
+   "heldout": {
+    "acc": 0.935097419694576,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "larger": {
+    "acc": 0.93975,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "endgame": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "n_features": 6
+  },
+  "no endgame features": {
+   "heldout": {
+    "acc": 0.9998946814112691,
+    "win_recall": 0.999887371533155,
+    "loss_recall": 1.0,
+    "balanced": 0.9999436857665776
+   },
+   "larger": {
+    "acc": 1.0,
+    "win_recall": 1.0,
+    "loss_recall": 1.0,
+    "balanced": 1.0
+   },
+   "endgame": {
+    "acc": 0.5,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "n_features": 12
+  },
+  "basic only": {
+   "heldout": {
+    "acc": 0.935097419694576,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "larger": {
+    "acc": 0.93975,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "endgame": {
+    "acc": 0.5,
+    "win_recall": 1.0,
+    "loss_recall": 0.0,
+    "balanced": 0.5
+   },
+   "n_features": 4
+  }
+ },
+ "mlp": {
+  "heldout": {
+   "acc": 1.0,
+   "win_recall": 1.0,
+   "loss_recall": 1.0,
+   "balanced": 1.0
+  },
+  "larger": {
+   "acc": 1.0,
+   "win_recall": 1.0,
+   "loss_recall": 1.0,
+   "balanced": 1.0
+  },
+  "endgame": {
+   "acc": 1.0,
+   "win_recall": 1.0,
+   "loss_recall": 1.0,
+   "balanced": 1.0
+  }
+ },
+ "heuristic": {
+  "heldout": {
+   "acc": 0.935097419694576,
+   "win_recall": 1.0,
+   "loss_recall": 0.0,
+   "balanced": 0.5
+  },
+  "larger": {
+   "acc": 0.93975,
+   "win_recall": 1.0,
+   "loss_recall": 0.0,
+   "balanced": 0.5
+  },
+  "endgame": {
+   "acc": 1.0,
+   "win_recall": 1.0,
+   "loss_recall": 1.0,
+   "balanced": 1.0
+  }
+ }
+}

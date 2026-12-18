@@ -1,0 +1,391 @@
+{
+ "move_quality": {
+  "rows": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   10
+  ],
+  "agents": {
+   "Learned eval, depth 1": [
+    {
+     "optimal_pct": 100.0,
+     "nodes": 24.33,
+     "ms": 0.09993572000439599
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 28.52,
+     "ms": 0.21753365998847585
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 33.74,
+     "ms": 0.2045715099939116
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 39.79,
+     "ms": 0.2798487300049146
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 50.28,
+     "ms": 0.4521748800027581
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 57.95,
+     "ms": 0.8960511700001916
+    }
+   ],
+   "Learned eval, depth 2": [
+    {
+     "optimal_pct": 100.0,
+     "nodes": 98.99,
+     "ms": 0.570580260002771
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 120.01,
+     "ms": 0.8179326899983153
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 151.8,
+     "ms": 1.4205396000079418
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 188.7,
+     "ms": 3.439392670001098
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 248.21,
+     "ms": 6.201626750006426
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 278.76,
+     "ms": 16.462485100000777
+    }
+   ],
+   "Learned eval, depth 3": [
+    {
+     "optimal_pct": 100.0,
+     "nodes": 433.11,
+     "ms": 1.4152357800048776
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 648.19,
+     "ms": 2.3329020099913578
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 949.62,
+     "ms": 3.377664189998768
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 1400.93,
+     "ms": 6.0760502000050565
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 2210.83,
+     "ms": 17.79195690999927
+    },
+    {
+     "optimal_pct": 100.0,
+     "nodes": 2872.05,
+     "ms": 34.69118957999967
+    }
+   ],
+   "Heuristic, depth 1": [
+    {
+     "optimal_pct": 9.0,
+     "nodes": 24.33,
+     "ms": 0.06473653999705675
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 28.52,
+     "ms": 0.047506760008673155
+    },
+    {
+     "optimal_pct": 6.0,
+     "nodes": 33.74,
+     "ms": 0.05175334000227849
+    },
+    {
+     "optimal_pct": 10.0,
+     "nodes": 39.79,
+     "ms": 0.06297005998931127
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 50.28,
+     "ms": 0.1694353600021259
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 57.95,
+     "ms": 0.17834197999491153
+    }
+   ],
+   "Heuristic, depth 2": [
+    {
+     "optimal_pct": 9.0,
+     "nodes": 95.76,
+     "ms": 0.6131519500002014
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 112.89,
+     "ms": 0.6768329700071263
+    },
+    {
+     "optimal_pct": 6.0,
+     "nodes": 133.62,
+     "ms": 0.943887809997932
+    },
+    {
+     "optimal_pct": 10.0,
+     "nodes": 157.73,
+     "ms": 1.6672156899949186
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 199.68,
+     "ms": 3.977889439987621
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 230.47,
+     "ms": 4.782176090000121
+    }
+   ],
+   "Heuristic, depth 3": [
+    {
+     "optimal_pct": 9.0,
+     "nodes": 671.87,
+     "ms": 2.9653104900000926
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 937.77,
+     "ms": 3.0467293300034726
+    },
+    {
+     "optimal_pct": 6.0,
+     "nodes": 1285.36,
+     "ms": 4.2662737300031495
+    },
+    {
+     "optimal_pct": 10.0,
+     "nodes": 1767.1,
+     "ms": 7.2535545600044316
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 2754.61,
+     "ms": 11.392153420000568
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 3622.14,
+     "ms": 17.79697576999979
+    }
+   ],
+   "Greedy": [
+    {
+     "optimal_pct": 8.0,
+     "nodes": 0.0,
+     "ms": 0.010254150002992901
+    },
+    {
+     "optimal_pct": 7.0,
+     "nodes": 0.0,
+     "ms": 0.009330650004812924
+    },
+    {
+     "optimal_pct": 6.0,
+     "nodes": 0.0,
+     "ms": 0.011776540002301772
+    },
+    {
+     "optimal_pct": 7.0,
+     "nodes": 0.0,
+     "ms": 0.014002740000478298
+    },
+    {
+     "optimal_pct": 10.0,
+     "nodes": 0.0,
+     "ms": 0.03849124000566917
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 0.0,
+     "ms": 0.028070620001017232
+    }
+   ],
+   "Random": [
+    {
+     "optimal_pct": 5.0,
+     "nodes": 0.0,
+     "ms": 0.0027296499956719344
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 0.0,
+     "ms": 0.0023761399927479943
+    },
+    {
+     "optimal_pct": 5.0,
+     "nodes": 0.0,
+     "ms": 0.0025083899936362286
+    },
+    {
+     "optimal_pct": 4.0,
+     "nodes": 0.0,
+     "ms": 0.0028510699974049203
+    },
+    {
+     "optimal_pct": 13.0,
+     "nodes": 0.0,
+     "ms": 0.00534433000439094
+    },
+    {
+     "optimal_pct": 4.0,
+     "nodes": 0.0,
+     "ms": 0.0038161700115324493
+    }
+   ]
+  }
+ },
+ "brute_force": {
+  "rows": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "brute_nodes": [
+   1146850.0833333333,
+   1492830.4166666667,
+   1500000.0,
+   1500000.0
+  ],
+  "brute_capped": [
+   9,
+   11,
+   12,
+   12
+  ],
+  "ours_nodes": [
+   34.75,
+   49.916666666666664,
+   64.0,
+   81.41666666666667
+  ],
+  "ours_optimal_pct": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ]
+ },
+ "tricks": {
+  "TT + ordering": {
+   "nodes": 1140.075,
+   "ms": 5.098328000005381,
+   "capped": 0
+  },
+  "ordering only": {
+   "nodes": 2187.775,
+   "ms": 10.718731549999916,
+   "capped": 0
+  },
+  "TT only": {
+   "nodes": 10693.55,
+   "ms": 11.872094174998438,
+   "capped": 0
+  },
+  "neither": {
+   "nodes": 50001.35,
+   "ms": 59.66472032499439,
+   "capped": 0
+  }
+ },
+ "ablation_play": {
+  "full": {
+   "mid_game": 100.0,
+   "end_game": 100.0
+  },
+  "no basic features": {
+   "mid_game": 100.0,
+   "end_game": 100.0
+  },
+  "no endgame features": {
+   "mid_game": 100.0,
+   "end_game": 80.5
+  },
+  "no bit features": {
+   "mid_game": 5.0,
+   "end_game": 46.5
+  }
+ },
+ "games": {
+  "n_starts": 150,
+  "Learned eval, depth 2": {
+   "Random": {
+    "win_pct_from_winning_seat": 100.0,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 100.0,
+    "n_losing_seat": 150,
+    "win_pct_overall": 100.0
+   },
+   "Greedy": {
+    "win_pct_from_winning_seat": 100.0,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 98.0,
+    "n_losing_seat": 150,
+    "win_pct_overall": 99.0
+   },
+   "Perfect (oracle)": {
+    "win_pct_from_winning_seat": 100.0,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 0.0,
+    "n_losing_seat": 150,
+    "win_pct_overall": 50.0
+   }
+  },
+  "Heuristic, depth 2": {
+   "Random": {
+    "win_pct_from_winning_seat": 99.33333333333333,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 98.0,
+    "n_losing_seat": 150,
+    "win_pct_overall": 98.66666666666667
+   },
+   "Greedy": {
+    "win_pct_from_winning_seat": 100.0,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 97.33333333333333,
+    "n_losing_seat": 150,
+    "win_pct_overall": 98.66666666666667
+   },
+   "Perfect (oracle)": {
+    "win_pct_from_winning_seat": 1.3333333333333333,
+    "n_winning_seat": 150,
+    "win_pct_from_losing_seat": 0.0,
+    "n_losing_seat": 150,
+    "win_pct_overall": 0.6666666666666666
+   }
+  }
+ }
+}
